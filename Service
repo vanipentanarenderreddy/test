@@ -1,0 +1,1 @@
+get-service  | select-object Name, Status
